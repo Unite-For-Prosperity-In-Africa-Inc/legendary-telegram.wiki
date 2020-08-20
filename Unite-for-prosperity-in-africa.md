@@ -1,0 +1,1 @@
+This is a nonprofit organization that provides help to need people mainly the refugees and other people who need help.
